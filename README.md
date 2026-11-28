@@ -1,4 +1,4 @@
-# SpeakUp AI 🎤
+#  SpeakUp AI 🎤
 
 SpeakUp AI is a voice-based interview preparation and personality development application built using Python and Streamlit.
 
